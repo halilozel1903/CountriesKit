@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/halilozel1903/CountriesKit/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/CountriesKit/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/Swift-6.2-F05138?logo=swift&logoColor=white" alt="Swift 6.2">
+  <img src="https://img.shields.io/badge/Swift-6.2%2B-F05138?logo=swift&logoColor=white" alt="Swift 6.2 or newer">
   <img src="https://img.shields.io/badge/iOS-17%2B-000000?logo=apple" alt="iOS 17+">
   <img src="https://img.shields.io/badge/iPadOS-17%2B-000000?logo=apple" alt="iPadOS 17+">
   <img src="https://img.shields.io/badge/data-mledoze%2Fcountries-55C7F0" alt="Data: mledoze/countries">
@@ -94,7 +94,7 @@ Or add it to `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/halilozel1903/CountriesKit", from: "1.0.0")
+    .package(url: "https://github.com/halilozel1903/CountriesKit", from: "1.1.0")
 ],
 targets: [
     .target(name: "MyApp", dependencies: [
@@ -259,12 +259,16 @@ cd Example && xcodegen generate && open CountriesAtlas.xcodeproj
 
 ## Requirements
 
-- Swift 6.2, Xcode 26
+- Xcode 26 or later (Swift 6.2 or newer); built and tested with Xcode 27 and Swift 6.4
 - iOS 17 and iPadOS 17 or later (macOS 14 for running the tests)
 
 ## Credits
 
 Country data from [mledoze/countries](https://github.com/mledoze/countries) by Mohammed Le Doze and contributors (ODbL 1.0), served by [jsDelivr](https://www.jsdelivr.com). Flag images from [flagcdn.com](https://flagcdn.com). REST Countries, whose v3.1 API this package first used, was built on the same dataset. This package is not affiliated with any of them.
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `swift test` before opening a PR.
 
 ## License
 

@@ -27,7 +27,7 @@ public struct CountriesConfiguration: Sendable {
     public init(
         datasetURL: URL = CountriesConfiguration.defaultDatasetURL,
         session: URLSession = .shared,
-        userAgent: String? = "CountriesKit/1.0 (+https://github.com/halilozel1903/CountriesKit)",
+        userAgent: String? = "CountriesKit/1.1 (+https://github.com/halilozel1903/CountriesKit)",
         timeout: TimeInterval = 30,
         cacheLifetime: TimeInterval = 6 * 60 * 60
     ) {
